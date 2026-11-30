@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="FleetCare_3_commits">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/FleetCare_3_commits/01_Integrante1_Modelo_Datos.zip!/" />
+      <root url="jar://$PROJECT_DIR$/FleetCare_3_commits/02_Integrante2_Modelo_y_Gestor.zip!/" />
+      <root url="jar://$PROJECT_DIR$/FleetCare_3_commits/03_Integrante3_Proyecto_Completo.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/fleetcare_basico.iml" filepath="$PROJECT_DIR$/fleetcare_basico.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/FleetCare_3_commits.iml" filepath="$PROJECT_DIR$/.idea/FleetCare_3_commits.iml" />
+>>>>>>> 3a6d8bb (commit parte 3 completo)
     </modules>
   </component>
 </project>
